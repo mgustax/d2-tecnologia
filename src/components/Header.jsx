@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import logo from '../assets/logo2.jpeg';
+import logo from '../assets/logo2.png';
 import Icon from './Icon';
 import './Header.css';
 

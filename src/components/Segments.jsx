@@ -1,14 +1,21 @@
+import photo0 from '../assets/0.webp';
+import photo1 from '../assets/1.webp';
+import photo2 from '../assets/2.webp';
+import photo3 from '../assets/3.webp';
+import photo4 from '../assets/4.webp';
+import photo5 from '../assets/5.webp';
+import photo6 from '../assets/6.webp';
 import Icon from './Icon';
 import './Segments.css';
 
 const segments = [
-  ['Supermercados','https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=900&q=82'],
-  ['Padarias','https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=82'],
-  ['Restaurantes','https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=82'],
-  ['Pet shops','https://images.unsplash.com/photo-1583337130417-3346a1be7dee?auto=format&fit=crop&w=900&q=82'],
-  ['Oficinas','https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=900&q=82'],
-  ['Distribuidoras','https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=82'],
-  ['Prestadores de serviços','https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=82'],
+  ['Supermercados',photo0],
+  ['Padarias',photo1],
+  ['Restaurantes',photo2],
+  ['Pet shops',photo3],
+  ['Oficinas',photo4],
+  ['Distribuidoras',photo5],
+  ['Prestadores de serviços',photo6],
 ];
 
 export default function Segments() {
