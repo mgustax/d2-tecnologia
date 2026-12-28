@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import logo from '../assets/logo2.png';
 import Icon from './Icon';
 import './Header.css';
 
@@ -7,7 +6,7 @@ const nav = [
   ['Soluções', '#solucoes'], ['Segmentos', '#segmentos'], ['Sobre nós', '#sobre'], ['Suporte', '#suporte'],
 ];
 
-export default function Header() {
+export default function Header({ logo, dark, onToggleTheme }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
     document.body.classList.toggle('menu-open', open);
@@ -32,6 +31,16 @@ export default function Header() {
           <a className="btn btn--primary" href="#contato" onClick={close}>Fale conosco</a>
         </div>
       </nav>
+      <button
+        type="button"
+        className="header__theme"
+        aria-label="Modo escuro"
+        aria-pressed={dark}
+        title={dark ? 'Ativar modo claro' : 'Ativar modo escuro'}
+        onClick={onToggleTheme}
+      >
+        <Icon name={dark ? 'sun' : 'moon'} size={21} />
+      </button>
     </div>
   </header>;
 }
