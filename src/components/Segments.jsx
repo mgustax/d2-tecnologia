@@ -9,20 +9,45 @@ import Icon from './Icon';
 import './Segments.css';
 
 const segments = [
-  ['Supermercados',photo0],
-  ['Padarias',photo1],
-  ['Restaurantes',photo2],
-  ['Pet shops',photo3],
-  ['Oficinas',photo4],
-  ['Distribuidoras',photo5],
-  ['Prestadores de serviços',photo6],
+  ['Supermercados', photo0],
+  ['Padarias', photo1],
+  ['Restaurantes', photo2],
+  ['Pet shops', photo3],
+  ['Oficinas', photo4],
+  ['Distribuidoras', photo5],
+  ['Prestadores de serviços', photo6],
 ];
 
 export default function Segments() {
-  return <section className="section segments" id="segmentos"><div className="container">
-    <div className="segments__head"><div className="section-heading"><span className="eyebrow">Para o seu mercado</span><h2>Atendemos diversos segmentos</h2><p>Soluções que se adaptam à realidade de cada negócio, com recursos específicos para cada operação.</p></div><a className="segments__link" href="#contato">Encontre a solução ideal <Icon name="arrow" size={18}/></a></div>
-    <div className="segments__grid">
-      {segments.map(([name,image],i)=><article className={`segment-card ${i===0?'segment-card--wide':''}`} key={name}><img src={image} alt={`${name} atendidos pela D2 Tecnologia`} loading="lazy"/><div><span>0{i+1}</span><h3>{name}</h3><Icon name="arrow"/></div></article>)}
-    </div>
-  </div></section>;
+  return (
+    <section className="section segments" id="segmentos">
+      <div className="container">
+        <div className="segments__head">
+          <div className="section-heading">
+            <span className="eyebrow">Para o seu mercado</span>
+            <h2>Atendemos diversos segmentos</h2>
+            <p>
+              Soluções que se adaptam à realidade de cada negócio, com recursos
+              específicos para cada operação.
+            </p>
+          </div>
+          <a className="segments__link" href="#contato">
+            Encontre a solução ideal <Icon name="arrow" size={18} />
+          </a>
+        </div>
+
+        <div className="segments__grid">
+          {segments.map(([name, image], index) => (
+            <article
+              key={name}
+              className={index === 0 ? 'segment-card segment-card--wide' : 'segment-card'}
+            >
+              <img src={image} alt="" loading="lazy" />
+              <h3>{name}</h3>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
 }
