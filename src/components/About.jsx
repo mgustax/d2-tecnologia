@@ -1,5 +1,5 @@
 import Icon from './Icon';
-import mark from '../assets/logo-d2.png';
+import mark from '../assets/avatar-3d.png';
 import './About.css';
 
 export default function About() {
