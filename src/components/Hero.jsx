@@ -34,7 +34,6 @@ export default function Hero() {
     <div className="hero__orb hero__orb--one"/><div className="hero__orb hero__orb--two"/>
     <div className="container hero__grid">
       <div className="hero__content">
-        <div className="hero__badge"><span/> Tecnologia que simplifica</div>
         <h1>Mais controle.<br/><span>Mais resultados</span><br/>para seu negócio.</h1>
         <p>Soluções de gestão e automação comercial para simplificar sua rotina, conectar sua operação e ajudar sua empresa a crescer.</p>
         <div className="hero__actions">

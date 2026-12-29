@@ -11,12 +11,12 @@ export default function Footer({ logo }) {
       <div className="footer__column"><h3>Atendimento</h3><a href="#suporte">Suporte</a><a href="#contato">Área do parceiro</a><a href="#contato">Solicitar demonstração</a><a href="mailto:atendimento@d2tecnologia.com">Política de privacidade</a></div>
       <div className="footer__column footer__contact">
         <h3>Fale com a D2</h3>
-        <a href="tel:+55816799907"><Icon name="phone" size={18}/>(81) 9679-9907</a>
+        <a href="tel:+558196441530"><Icon name="phone" size={18}/>(81) 9644-1530</a>
         <a href="mailto:atendimento@d2tecnologia.com">
           <Icon name="gmail" size={18}/>atendimento@d2tecnologia.com
         </a>
         <div className="footer__social">
-          <a href="https://wa.me/55816799907" target="_blank" rel="noreferrer" aria-label="WhatsApp da D2 Tecnologia">
+          <a href="https://wa.me/558196441530" target="_blank" rel="noreferrer" aria-label="WhatsApp da D2 Tecnologia">
             <Icon name="whatsapp" size={20} className="footer__whatsapp"/>
           </a>
           <a href="mailto:atendimento@d2tecnologia.com" aria-label="E-mail da D2 Tecnologia">

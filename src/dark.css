@@ -3,7 +3,7 @@
   --white: #091425;
   --surface: #101e34;
   --surface-blue: #1c3255;
-  --text: rgb(255,122,14);
+  --text: var(--orange);
   --muted: #aec0da;
   --line: #2b405f;
   --shadow: 0 18px 55px rgb(0 0 0 / 25%);
@@ -22,9 +22,9 @@
   color: #8cb4ff;
 }
 
-[data-theme="dark"] .header__theme { color: #ffd577; }
+[data-theme="dark"] .header__theme { color: var(--orange); }
 [data-theme="dark"] .header__toggle { color: var(--text); }
-[data-theme="dark"] .btn--primary { background: rgb(255, 122, 14); }
+[data-theme="dark"] .btn--primary { background: var(--orange); }
 [data-theme="dark"] .btn--primary:hover { background: #1946ad; }
 
 [data-theme="dark"] :is(.solutions, .testimonials, .cta, .header__nav.is-open) {
