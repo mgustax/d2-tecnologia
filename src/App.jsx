@@ -47,7 +47,7 @@ export default function App() {
       <FAQ />
       <CTA />
     </main>
-    <Footer logo={brandLogo} />
+    <Footer logo={darkLogo} />
     <WhatsAppButton />
   </>;
 }

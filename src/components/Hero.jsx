@@ -41,7 +41,7 @@ export default function Hero() {
           <a className="btn btn--light" href="#contato">Solicitar demonstração <Icon name="arrow" size={18}/></a>
           <a className="btn btn--outline" href="#solucoes">Conhecer soluções</a>
         </div>
-        <div className="hero__note"><span className="hero__avatars"><i>D2</i><i>20+</i></span><span>Experiência e suporte<br/>em cada etapa</span></div>
+        <div className="hero__note"><span className="hero__avatars"><i>D2</i><i>20+</i></span><span>Há 20 anos no mercado<br/> Oferecendo suporte expecializado em cada etapa</span></div>
       </div>
       <DeviceScene />
     </div>
